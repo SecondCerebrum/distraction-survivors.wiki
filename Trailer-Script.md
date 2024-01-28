@@ -39,3 +39,5 @@ And how much for all of this?
 It would be too boring to just buy our game once and forget too quickly.
 
 That's why we offer you a unique offer to subscribe Distraction Survivors for only $99**** per day.
+
+Don't wait for sale because there will be none and contact your local game dealer right now!
