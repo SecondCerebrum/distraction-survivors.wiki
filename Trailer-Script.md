@@ -33,3 +33,9 @@ We got you covered! You can use every type of currency because money is money, a
 Without spending money, you can't even earn money! How cool is that?! Now, here's a route with some chest hair!
 
 You like achievements? But they're only shown once? We have a solution! You can buy a special skill to see them every time you do something special.
+
+And how much for all of this?
+
+It would be too boring to just buy our game once and forget too quickly.
+
+That's why we offer you a unique offer to subscribe Distraction Survivors for only $99**** per day.
