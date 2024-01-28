@@ -34,7 +34,7 @@ Without spending money, you can't even earn money! How cool is that?! Now, that'
 
 You like achievements? But they're only shown once? We have a solution! You can buy a special skill to see them every time you do something special.
 
-Want to save your game progress? That's also possible! With special paid skill, of course.
+Want to save your game progress? That's also possible!
 
 Remember - grind is for people without lives, real winners are those who don't hesitate to spend money!
 
